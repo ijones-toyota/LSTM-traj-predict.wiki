@@ -1,5 +1,6 @@
 # cross_val.lua  
-
+Loads networks from checkpoint and propagates simulated trajectories in order to analyze the performance of the networks.  
+Goes through all ten folds of cross validation and outputs a csv file for each containing the propagated trajectories from each fold.
 
 # error.py  
 Script for computing RMSE, negative state value calculations, jerk sign inversion calculations, and KL divergence.  
