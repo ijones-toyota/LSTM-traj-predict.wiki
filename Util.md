@@ -51,7 +51,9 @@ Next timestep state data for network: 7793x120x6 tensor where 2nd dimension is t
 
 # CarDataLoader.lua  
 Reads in network X and Y tensor data and stores for use in network and analysis.  
-Modified for augmented inputs vs basic inputs (augmented = including all neighboring vehicles in trajectory propagation, basic = only include leader vehicle in trajectory propagation)  
+Modified for augmented inputs vs basic inputs  
+* augmented = including all neighboring vehicles in trajectory propagation  
+* basic = only include leader vehicle in trajectory propagation)  
 
 # convert.lua  
 Script for shifting/scaling input tensors and performing acc bin searches  
