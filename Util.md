@@ -56,7 +56,7 @@ Column 21: dr_t
 Column 22: rr_t  
 Column 23: ar_t  
 Column 24: dbr_t  
-Column 25: rbr_t 
+Column 25: rbr_t  
 Column 26: abr_t  
 Column 27: v_tprime  
 Column 28: a_tprime  
