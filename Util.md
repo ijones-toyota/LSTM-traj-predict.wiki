@@ -120,7 +120,7 @@ botright/ego space headway, botright/ego velocity differential]
 
 #### labels.t7  
 Next timestep state data for network: x120x20 tensor where 2nd dimension is timesteps and 3rd dimension is values.  
-20 values are:  
+18 values are:  
 [ego velocity, ego acceleration,  
 leader position, leader velocity,  
 follower position, follower velocity  
